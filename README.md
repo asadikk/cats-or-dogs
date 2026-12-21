@@ -73,7 +73,6 @@ The model always answers cat or dog, even for a picture of neither. The confiden
 
 ## Limitations
 
-- Two images appear in both the training and validation folders (`dog.3082`/`dog.2027` and `cat.12408`/`cat.2339`). The effect on the scores is at most 0.08 percentage points.
 - ImageNet includes many cat and dog breeds, which gives MobileNetV2 a head start on this task.
 
 ## Files
