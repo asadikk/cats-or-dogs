@@ -85,3 +85,7 @@ The model always answers cat or dog, even for a picture of neither. The confiden
 | `my_models/` | Trained models (not in git) |
 | `my_models_history/` | Loss and accuracy for each epoch |
 | `docs/` | Images used in this README |
+
+## License
+
+The code is released under the [MIT License](LICENSE). It does not cover the dataset or the sample photos shown in the notebook and `docs/`.
